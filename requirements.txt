@@ -5,7 +5,7 @@
 
 # === AWS & API communication ===
 boto3==1.38.46            # AWS SDK for Python; used to interact with Amazon Bedrock
-requests==2.32.4          # Used to call external APIs like PIC-SURE
+requests==2.33.0          # Used to call external APIs like PIC-SURE
 
 # === Data manipulation ===
 pandas==1.5.3             # For data handling and tabular manipulation
